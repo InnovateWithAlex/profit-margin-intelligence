@@ -1,6 +1,6 @@
 # Licensing and distribution scope
 
-Copyright (c) 2026 Alexander Naudé. The owner authorised MIT licensing of the original application source on 1 December 2026. See [LICENSE](../LICENSE). This prepared release remains subject to separate distribution approval. Third-party components retain their own terms. No other project is included in the grant.
+Copyright (c) 2026 Alexander Naudé. The owner authorised MIT licensing of the original application source on 1 December 2026. See [LICENSE](../LICENSE). Public source distribution under MIT was authorised on 1 December 2026. Standalone creative-media distribution is separate. Third-party components retain their own terms. No other project is included in the grant.
 
 ## Third-party dependencies
 
@@ -8,7 +8,7 @@ Python packages are installed separately by the user; no wheels, virtual environ
 
 ## Assets
 
-Synthetic data, application screenshots, original CSS/SVG graphics and original source were prepared for this project. No external stock images or music samples were identified. System fonts are referenced or rendered into pixels; no font binaries are included. The procedural soundtrack generation source is included, not the finished WAV or MP4. The owner authorised preparation of the creative assets for distribution, subject to separate rights review and approval. The MIT grant covers original source and associated documentation; it is not a blanket licence for standalone media. Screenshots are provided as illustrative documentation. No exclusive copyright in purely generated music is asserted.
+Synthetic data, application screenshots, original CSS/SVG graphics and original source were prepared for this project. No external stock images or music samples were identified. System fonts are referenced or rendered into pixels; no font binaries are included. The procedural soundtrack generation source is included, not the finished WAV or MP4. A separate corrected V02 promotional publication edition was authorised on 1 December 2026; publication follows verification of the live source link and acceptance of the corrected video, subject to applicable media rights and platform terms. Frozen masters are preserved. The MIT grant covers original source and associated documentation; it is not a blanket licence for standalone media. Screenshots are provided as illustrative documentation. No exclusive copyright in purely generated music is asserted.
 
 ## Scope and references
 

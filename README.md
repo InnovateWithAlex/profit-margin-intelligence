@@ -129,6 +129,6 @@ AI-assisted development helped produce the software, documentation and procedura
 
 ## Release history and licence
 
-V02 introduced the commercial contribution model, Alpine theme, Midnight switch and signed comparison bars. 97 tests passed on Windows; owner accepted the UI, Studio mode, both video formats and original soundtrack on 1 December 2026. 
+V02 introduced the commercial contribution model, Alpine theme, Midnight switch and signed comparison bars. 97 tests passed on Windows; owner accepted the UI, Studio mode, both video formats and original soundtrack on 1 December 2026. Master formally accepted and froze V02 on the same date.
 
-Software version: **1.0.0** (prepared release), independent of the App Studio episode number and historical API version. See [CHANGELOG.md](CHANGELOG.md). Original source is licensed under [MIT](LICENSE), copyright (c) 2026 Alexander Naudé. Third-party dependencies retain their own licences; see [licensing and notices](docs/LICENSING.md). Illustrative media distribution is separate from the code licence.
+Software version: **1.0.0**, independent of the App Studio episode number and historical API version. See [CHANGELOG.md](CHANGELOG.md). Original source is licensed under [MIT](LICENSE), copyright (c) 2026 Alexander Naudé. Third-party dependencies retain their own licences; see [licensing and notices](docs/LICENSING.md). Illustrative media distribution is separate from the code licence.
